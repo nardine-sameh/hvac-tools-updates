@@ -1,2 +1,1 @@
 # Signed by the owner. Format: tool|variant|version|tag/file|sha256|notes(base64)
-selftest|any|20261210-0000|selftest/wallexposure-2024-20261210-1711.hup|820f1ce13debe114d05a6430bb60be05b6e27ea03af496d22ef80eba4af041eb|
