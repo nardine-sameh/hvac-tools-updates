@@ -1,2 +1,4 @@
 # Signed by the owner. Format: tool|variant|version|tag/file|sha256|notes(base64)
 airbalance-revit|2024|20261210-1729|airbalance-revit-20261210-1729/airbalance-revit-2024-20261210-1729.hup|d58b87b9006b66370ed9d92c29d6e2f12edbf7d424248e053de44c5ef9529017|Rmlyc3QgdmVyc2lvbiB3aXRoIHRoZSBDaGVjayBmb3IgdXBkYXRlIGJ1dHRvbi4=
+hvactools|2024|20261210-1730|hvactools-20261210-1730/hvactools-2024-20261210-1730.hup|6e99a2572f8015745551b12629a2ffb6f24cd90526cc3dd46fa9d0714c910771|Rmlyc3QgdmVyc2lvbiB3aXRoIHRoZSBDaGVjayBmb3IgdXBkYXRlIGJ1dHRvbi4=
+hvactools|2025|20261210-1730|hvactools-20261210-1730/hvactools-2025-20261210-1730.hup|68fdcd552c9a5f0c297e0a5399144be8bdb8e597202a5d2fb8e3a77f427cef4b|Rmlyc3QgdmVyc2lvbiB3aXRoIHRoZSBDaGVjayBmb3IgdXBkYXRlIGJ1dHRvbi4=
