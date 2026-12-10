@@ -1,1 +1,2 @@
 # Signed by the owner. Format: tool|variant|version|tag/file|sha256|notes(base64)
+airbalance-revit|2024|20261210-1729|airbalance-revit-20261210-1729/airbalance-revit-2024-20261210-1729.hup|d58b87b9006b66370ed9d92c29d6e2f12edbf7d424248e053de44c5ef9529017|Rmlyc3QgdmVyc2lvbiB3aXRoIHRoZSBDaGVjayBmb3IgdXBkYXRlIGJ1dHRvbi4=
